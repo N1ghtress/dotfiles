@@ -1,5 +1,12 @@
-#!/usr/bin/env bash
-count=$(ls $WALLPAPER_DIR | wc -l)
-wallpaper=$WALLPAPER_DIR/$(ls $WALLPAPER_DIR | rofi -dmenu -i -L $count) || exit 0
-echo $count
-matugen --verbose --prefer lightness image $wallpaper
+#!/bin/bash
+dir="$1"
+count=$(ls $dir | wc -l)
+case "$2" in
+    "--random"|"-r")
+        wallpaper=$(ls $dir | sort -R | tail -1)
+        ;;
+    *)
+        wallpaper=$(ls $dir | rofi -dmenu -i -L $count) || exit 0
+        ;;
+esac
+matugen --verbose --prefer lightness image $dir/$wallpaper

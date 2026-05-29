@@ -12,7 +12,7 @@
         "./modules/pulseaudio.jsonc",
     ],
     "modules-left": [
-        "group/power",
+        "custom/power",
         "hyprland/workspaces",
     ],
     "modules-center": [

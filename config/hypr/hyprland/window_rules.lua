@@ -25,7 +25,7 @@ hl.window_rule({
 hl.window_rule({
   name = "workspace 3",
   match = {
-    class = "discord"
+    class = "vesktop"
   },
   workspace = "3"
 })

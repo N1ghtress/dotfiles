@@ -1,4 +1,5 @@
 * {
+    wallpaper: url("/home/knightress/Images/Wallpaper/yasuo-and-riven-spirit-blossom.jpg", width);
     primary: #eeb4ea;
     primary-fixed: #ffd6fa;
     primary-fixed-dim: #eeb4ea;

@@ -1,0 +1,107 @@
+@import "colors.rasi"
+
+* {
+    mainbox-spacing:             100px;
+    mainbox-margin:              100px 300px;
+    message-margin:              0px 400px;
+    message-padding:             15px;
+    message-border-radius:       100%;
+
+    background-window:           black/80%;
+    background-normal:           @on-surface;
+    background-selected:         @primary;
+    foreground-normal:           @on-surface;
+    foreground-selected:         @on-primary;
+}
+
+window {
+    transparency:                "real";
+    location:                    center;
+    anchor:                      center;
+    fullscreen:                  true;
+    cursor:                      "default";
+    background-color:            var(background-window);
+}
+
+mainbox {
+    enabled:                     true;
+    spacing:                     var(mainbox-spacing);
+    margin:                      var(mainbox-margin);
+    background-color:            transparent;
+    children:                    [ "dummy", "inputbar", "listview", "message", "dummy" ];
+}
+
+inputbar {
+    enabled:                     true;
+    background-color:            transparent;
+    children:                    [ "dummy", "prompt", "dummy"];
+}
+
+dummy {
+    background-color:            transparent;
+}
+
+prompt {
+    enabled:                     true;
+    font:                        "Ubuntu 64";
+    background-color:            transparent;
+    text-color:                  var(foreground-normal);
+}
+
+message {
+    enabled:                     true;
+    border: 0;
+    margin:                      var(message-margin);
+    padding:                     var(message-padding);
+    border-radius:               var(message-border-radius);
+    background-color:            var(background-normal);
+    text-color:                  @surface;
+}
+
+textbox {
+    font:                        "Ubuntu 16";
+    background-color:            transparent;
+    text-color:                  inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+listview {
+    margin: 0px 240px;
+    border: 0;
+    enabled: true;
+    expand: false;
+    columns: 4;
+    lines: 1;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    reverse:                     false;
+    fixed-height:                true;
+    fixed-columns:               true;
+    
+    spacing:                     20px;
+    background-color:            transparent;
+    cursor:                      "default";
+}
+
+element {
+    enabled:                     true;
+    padding:                     55px 35px;
+    border-radius:               100%;
+    background-color:            var(background-normal);
+    text-color:                  var(foreground-normal);
+    cursor:                      pointer;
+}
+element-text {
+    font:                        "Ubuntu 48";
+    background-color:            transparent;
+    text-color:                  inherit;
+    cursor:                      inherit;
+    horizontal-align:            0.5;
+}
+element selected.normal {
+    background-color:            var(background-selected);
+    text-color:                  var(foreground-selected);
+}

@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+
+theme="$HOME/.config/rofi/modern/powermenu.rasi"
+
+# Commands
+uptime="`uptime -p | sed -e 's/up //g'`"
+host=`hostname`
+
+# Options
+shutdown='⏻'
+reboot=''
+sleep=''
+lock=''
+
+rofi_cmd() {
+	rofi -dmenu -p "Goodbye ${USER}" -mesg "Uptime: $uptime" -config $theme
+}
+
+run_rofi() {
+	echo -e "$shutdown\n$reboot\n$sleep\n$lock" | rofi_cmd
+}
+
+chosen="$(run_rofi)"
+case $chosen in
+	$shutdown)
+		systemctl poweroff
+		;;
+	$reboot)
+		systemctl reboot
+		;;
+	$sleep)
+		systemctl sleep
+		;;
+	$lock)
+		hyprlock
+		;;
+esac

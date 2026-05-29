@@ -1,6 +1,6 @@
 {
     "custom/matugen": {
-        "on-click": "setsid wallpaperpicker",
+        "on-click": "setsid wallpaperpicker ~/Images/Wallpaper",
         "format": "󱡶",
         "tooltip": false,
     },

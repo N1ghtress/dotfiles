@@ -1,14 +1,19 @@
 #workspaces button {
-    margin: 0;
-    padding: 0;
+  padding: 0;
+  min-width: 0;
+  background-color: transparent;
 }
 
 #workspaces .taskbar-window {
-    padding: 0 12px;
-    font-weight: normal;
+  padding: 0 12px;
+  font-weight: normal;
+}
+
+#workspaces .taskbar-window button:hover {
+  background-color: blue;
 }
 
 #workspaces .taskbar-window.active {
-    color: @on-primary;
-    background-color: @primary;
+  color: @on-primary;
+  background-color: @primary;
 }

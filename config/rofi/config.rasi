@@ -10,4 +10,4 @@ configuration {
 	window-format: "{w} · {c} · {t}";
 }
 
-@theme "~/.config/rofi/classic.rasi"
+@theme "./modern/dmenu.rasi"

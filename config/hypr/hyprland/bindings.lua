@@ -1,12 +1,12 @@
-
--- Bindings
 local terminal = "kitty"
 local screenshot_clip = "hyprshot -m region --clipboard-only"
 local screenshot = "hyprshot -m region"
 local fileManager = "thunar"
 local menu = "rofi -show drun -matching fuzzy"
+local windows = "rofi -show window -window-thumbnail"
 local lockscreen = "hyprlock"
 
+hl.bind("SUPER + Q", hl.dsp.workspace.toggle_special())
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind("SUPER + S", hl.dsp.exec_cmd(screenshot_clip))
 hl.bind("Print", hl.dsp.exec_cmd(screenshot))
@@ -14,12 +14,12 @@ hl.bind("SUPER + Z", hl.dsp.window.kill())
 hl.bind("SUPER + E", hl.dsp.exec_cmd(fileManager))
 hl.bind("SUPER + V", hl.dsp.window.float())
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd(menu))
-hl.bind("SUPER + L", hl.dsp.exec_cmd(lockscreen))
 hl.bind("SUPER + f", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
 hl.bind("SUPER + h", hl.dsp.focus({ direction = "l" }))
 hl.bind("SUPER + l", hl.dsp.focus({ direction = "r" }))
 hl.bind("SUPER + k", hl.dsp.focus({ direction = "u" }))
 hl.bind("SUPER + j", hl.dsp.focus({ direction = "d" }))
+hl.bind("ALT + TAB", hl.dsp.exec_cmd(windows))
 hl.bind("SUPER + SHIFT + h", hl.dsp.window.move({ direction = "l"}))
 hl.bind("SUPER + SHIFT + l", hl.dsp.window.move({ direction = "r"}))
 hl.bind("SUPER + SHIFT + k", hl.dsp.window.move({ direction = "u"}))
