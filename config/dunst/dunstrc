@@ -29,9 +29,9 @@
     horizontal_padding = 8
     text_icon_padding = 0
 
-    frame_color = "#eeb4ea"
-    highlight = "#eeb4ea"
-    separator_color= "#998d96"
+    frame_color = "#e3c36c"
+    highlight = "#e3c36c"
+    separator_color= "#989080"
 
     # Sort type.
     # possible values are:
@@ -128,20 +128,20 @@
 
 [urgency_low]
     timeout = 5
-    background = "#171216"
-    foreground = "#ebdfe6"
-    highlight = "#633664"
+    background = "#16130b"
+    foreground = "#eae1d4"
+    highlight = "#584400"
 
 [urgency_normal]
     timeout = 10
-    background = "#171216"
-    foreground = "#ebdfe6"
-    highlight = "#633664"
+    background = "#16130b"
+    foreground = "#eae1d4"
+    highlight = "#584400"
 
 [urgency_critical]
     timeout = 0
-    background = "#171216"
-    foreground = "#ebdfe6"
+    background = "#16130b"
+    foreground = "#eae1d4"
     highlight = "#ffb4ab"
 
 # Every section that isn't one of the above is interpreted as a rules to

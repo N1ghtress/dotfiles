@@ -4,6 +4,7 @@
     "height": 42,
     "position": "bottom",
     "include": [
+        "./modules/cpu.jsonc",
         "./modules/clock.jsonc",
         "./modules/hyprland.jsonc",
         "./modules/matugen.jsonc",
@@ -20,6 +21,7 @@
     ],
     "modules-right": [
         "custom/matugen",
+        "cpu",
         "pulseaudio",
         "clock",
     ],

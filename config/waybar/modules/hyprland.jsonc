@@ -3,6 +3,7 @@
         "disable-scroll": true,
         "all-outputs": true,
         "format": "{windows}",
+        "format-window-separator": "",
         "workspace-taskbar": {
             "enable": true,
             "update-active-window": true,
