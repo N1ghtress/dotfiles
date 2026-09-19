@@ -139,7 +139,7 @@
     highlight = "#584400"
 
 [urgency_critical]
-    timeout = 0
+    timeout = 5
     background = "#16130b"
     foreground = "#eae1d4"
     highlight = "#ffb4ab"

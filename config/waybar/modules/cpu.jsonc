@@ -1,0 +1,6 @@
+{
+    "cpu": {
+        "format": "\uf4bc",
+        "on-click": "kitty btop",
+    }
+}
