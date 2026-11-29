@@ -2,7 +2,7 @@ local terminal = "kitty"
 local screenshot_clip = "hyprshot -m region --clipboard-only"
 local screenshot = "hyprshot -m region"
 local fileManager = "thunar"
-local menu = "rofi -show drun -matching fuzzy"
+local menu = "rofi -show drun -matching fuzzy -sorting-method fzf"
 local windows = "rofi -show window -window-thumbnail"
 local lockscreen = "hyprlock"
 

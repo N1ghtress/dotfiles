@@ -36,5 +36,8 @@ hl.config({
   },
   binds = {
     drag_threshold = 10
+  },
+  render = {
+    new_render_scheduling = true,
   }
 })
