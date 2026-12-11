@@ -1,7 +1,7 @@
 {
     "reload_style_on_change": true,
     "layer": "top",
-    "height": 42,
+    "height": 36,
     "position": "bottom",
     "include": [
         "./modules/cpu.jsonc",

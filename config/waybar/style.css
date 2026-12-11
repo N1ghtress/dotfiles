@@ -7,11 +7,8 @@
 @import "styles/pulseaudio.css";
 
 * {
-  margin: 0px;
-  padding: 0px;
-  min-height: 0px;
-  border: none;
   border-radius: 0;
+  border: 0;
   font-family: Ubuntu;
   font-size: 18px;
 }
@@ -23,12 +20,7 @@ window#waybar {
 
 #cpu:hover,
 #clock:hover,
-#custom-matugen:hover,
-#custom-power:hover,
-#custom-lock:hover,
-#custom-reboot:hover,
-#custom-quit:hover,
 #pulseaudio:hover {
-  color: @on_primary;
-  background-color: @primary;
+  /* color: @on_primary; */
+  /* background-color: @primary; */
 }

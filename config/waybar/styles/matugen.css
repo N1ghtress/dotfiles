@@ -1,3 +1,7 @@
 #custom-matugen {
-    padding: 0 18px;
+  padding: 0 18px;
+}
+
+#custom-matugen:hover {
+  background-color: red;
 }
