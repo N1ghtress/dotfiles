@@ -20,7 +20,9 @@ window#waybar {
 
 #cpu:hover,
 #clock:hover,
-#pulseaudio:hover {
-  /* color: @on_primary; */
-  /* background-color: @primary; */
+#pulseaudio:hover,
+*:hover>#custom-power,
+*:hover>#custom-matugen {
+  color: @on_primary;
+  background-color: @primary;
 }
